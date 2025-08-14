@@ -1,0 +1,28 @@
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\bin\Debug\net9.0\KailashNCCLab.exe
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\bin\Debug\net9.0\KailashNCCLab.deps.json
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\bin\Debug\net9.0\KailashNCCLab.runtimeconfig.json
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\bin\Debug\net9.0\KailashNCCLab.dll
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\bin\Debug\net9.0\KailashNCCLab.pdb
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.AssemblyInfoInputs.cache
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.AssemblyInfo.cs
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.csproj.CoreCompileInputs.cache
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.dll
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\obj\Debug\net9.0\refint\KailashNCCLab.dll
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.pdb
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.genruntimeconfig.cache
+C:\Users\panth\Desktop\6th sem\dot net\KailashNCCLab\obj\Debug\net9.0\ref\KailashNCCLab.dll
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\bin\Debug\net9.0\KailashNCCLab.exe
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\bin\Debug\net9.0\KailashNCCLab.deps.json
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\bin\Debug\net9.0\KailashNCCLab.runtimeconfig.json
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\bin\Debug\net9.0\KailashNCCLab.dll
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\bin\Debug\net9.0\KailashNCCLab.pdb
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.AssemblyInfoInputs.cache
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.AssemblyInfo.cs
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.csproj.CoreCompileInputs.cache
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.dll
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\obj\Debug\net9.0\refint\KailashNCCLab.dll
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.pdb
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\obj\Debug\net9.0\KailashNCCLab.genruntimeconfig.cache
+C:\Users\panth\Desktop\6th sem\Net Centric Computing\KailashNCCLab\obj\Debug\net9.0\ref\KailashNCCLab.dll
